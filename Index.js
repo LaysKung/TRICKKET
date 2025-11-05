@@ -124,7 +124,7 @@ if (
   !interaction.member.permissions.has(PermissionFlagsBits.Administrator)
 ) {
   return interaction.reply({
-    content: '❌ เฉพาะเจ้าของเซิร์ฟเวอร์หรือแอดมินเท่านั้นที่ใช้คำสั่งนี้ได้!',
+    content: '❌ คุณไม่มีสิทธ์ไช้คำสั่งนี้!',
     ephemeral: true,
   });
 }
