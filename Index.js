@@ -119,4 +119,14 @@ client.on('ready', async () => {
   ]);
 });
 
+if (
+  interaction.user.id !== interaction.guild.ownerId &&
+  !interaction.member.permissions.has(PermissionFlagsBits.Administrator)
+) {
+  return interaction.reply({
+    content: '❌ เฉพาะเจ้าของเซิร์ฟเวอร์หรือแอดมินเท่านั้นที่ใช้คำสั่งนี้ได้!',
+    ephemeral: true,
+  });
+}
+
 client.login(process.env.DISCORD_TOKEN);
